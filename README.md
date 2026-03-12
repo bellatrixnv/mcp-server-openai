@@ -1,5 +1,7 @@
 # OpenAI MCP Server
 
+[![Python](https://img.shields.io/badge/python-3.x-blue)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![MCPAmpel](https://img.shields.io/endpoint?url=https://mcpampel.com/badge/pierrebrunelle/mcp-server-openai.json)](https://mcpampel.com/repo/pierrebrunelle/mcp-server-openai)
+
 Query OpenAI models directly from Claude using MCP protocol.
 
 ![preview](preview.png)
